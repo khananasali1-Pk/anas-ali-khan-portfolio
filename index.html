@@ -17,8 +17,9 @@ section{padding:78px 0;border-top:1px solid #211d16}h2{font-size:clamp(30px,4vw,
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);padding:25px;border-radius:7px}.card h3{margin:0 0 10px;color:var(--gold2)}.card p{margin:0;color:var(--muted);font-size:15px}
 .skills{display:flex;flex-wrap:wrap;gap:12px}.skill{border:1px solid var(--line);background:var(--panel);padding:11px 16px;border-radius:4px;color:#e8dfcc}
 .work-note{color:var(--muted);margin-top:-14px;margin-bottom:25px}.work-link{display:inline-block;color:var(--gold);margin-top:15px;font-weight:bold}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.video-card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}.video-card video{display:block;width:100%;aspect-ratio:16/9;background:#000;object-fit:contain}.video-info{padding:18px}.video-info h3{color:var(--gold2);margin:0 0 6px}.video-info p{color:var(--muted);font-size:14px;margin:0}
 .contact{background:linear-gradient(120deg,#17130d,#0b0b0b);border:1px solid var(--line);padding:35px;border-radius:8px}footer{padding:28px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
-@media(max-width:700px){nav{align-items:flex-start;flex-direction:column}nav ul{gap:13px;flex-wrap:wrap}.hero{padding:75px 0}.grid{grid-template-columns:1fr}section{padding:58px 0}}
+@media(max-width:700px){nav{align-items:flex-start;flex-direction:column}nav ul{gap:13px;flex-wrap:wrap}.hero{padding:75px 0}.grid,.video-grid{grid-template-columns:1fr}section{padding:58px 0}}
 </style></head><body>
 <header><div class="wrap"><nav><a class="logo" href="#home">ANAS <span>ALI KHAN</span></a>
 <ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#skills">Skills</a></li><li><a href="#work">Portfolio</a></li><li><a href="#contact">Contact</a></li></ul></nav></div></header>
@@ -37,10 +38,15 @@ section{padding:78px 0;border-top:1px solid #211d16}h2{font-size:clamp(30px,4vw,
 <article class="card"><h3>AI Video Creation</h3><p>AI-assisted video concepts and visual storytelling for brands and creators.</p></article></div></div></section>
 <section id="skills"><div class="wrap"><div class="section-tag">Tools I use</div><h2>Skills & Software</h2><div class="skills">
 <span class="skill">Adobe Photoshop</span><span class="skill">Adobe Illustrator</span><span class="skill">Premiere Pro</span><span class="skill">After Effects</span><span class="skill">CapCut Pro</span><span class="skill">Google Flow</span><span class="skill">ChatGPT</span><span class="skill">AI Creative Tools</span></div></div></section>
-<section id="work"><div class="wrap"><div class="section-tag">Selected work</div><h2>My Portfolio</h2><p class="work-note">Explore my design projects and video work through the portfolio links below.</p><div class="grid">
-<article class="card"><h3>Graphic Design & Creative Projects</h3><p>Browse selected graphic design, branding and visual design work.</p><a class="work-link" href="https://www.behance.net/khananasal44de" target="_blank" rel="noopener">Explore Behance →</a></article>
-<article class="card"><h3>Video Editing & AI Videos</h3><p>Watch video editing, promotional and AI video projects.</p><a class="work-link" href="https://drive.google.com/drive/folders/1xIzFfPRcvgRybJlCA57psTWQg8ndRmaO" target="_blank" rel="noopener">View Video Portfolio →</a></article>
-<article class="card"><h3>Professional Profile</h3><p>Connect with me and explore my professional background.</p><a class="work-link" href="https://www.linkedin.com/in/anas-ali-khan-a13216126/" target="_blank" rel="noopener">Visit LinkedIn →</a></article></div></div></section>
+<section id="work"><div class="wrap"><div class="section-tag">Selected work</div><h2>Video Editing & AI Video Creation</h2><p class="work-note">Watch selected promotional, AI-generated and creative video projects directly below.</p>
+<div class="video-grid">
+<article class="video-card"><video controls preload="metadata"><source src="Creating_promotional_video_for_logo_33094188_1080p.mp4" type="video/mp4">Your browser does not support video.</video><div class="video-info"><h3>Logo Promotional Video</h3><p>Promotional video project.</p></div></article>
+<article class="video-card"><video controls preload="metadata"><source src="Create_AI_promotional_video_64a01cbe.mp4" type="video/mp4">Your browser does not support video.</video><div class="video-info"><h3>AI Promotional Video</h3><p>AI-assisted promotional video project.</p></div></article>
+<article class="video-card"><video controls preload="metadata"><source src="Creating_social_media_design_video_6025a04b.mp4" type="video/mp4">Your browser does not support video.</video><div class="video-info"><h3>Social Media Design Video</h3><p>Social media design showcase.</p></div></article>
+</div>
+<p class="work-note" style="margin-top:24px">More design projects: <a class="work-link" href="https://www.behance.net/khananasal44de" target="_blank" rel="noopener">Explore Behance →</a></p>
+<p class="work-note">Additional video work: <a class="work-link" href="https://drive.google.com/drive/folders/1xIzFfPRcvgRybJlCA57psTWQg8ndRmaO" target="_blank" rel="noopener">View Google Drive Portfolio →</a></p>
+</div></section>
 <section id="contact"><div class="wrap"><div class="contact"><div class="section-tag">Let's work together</div><h2>Have a project in mind?</h2><p class="about">I'm open to remote opportunities, freelance projects and creative collaborations.</p>
 <div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/anas-ali-khan-a13216126/" target="_blank" rel="noopener">Contact on LinkedIn</a><a class="btn" href="https://www.behance.net/khananasal44de" target="_blank" rel="noopener">View Behance</a></div></div></div></section>
 </main><footer><div class="wrap">© 2026 Anas Ali Khan · Creative Visual Designer</div></footer></body></html>
