@@ -1,127 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#171717">
-  <title>Anas Ali Khan | Creative Visual Designer</title>
-  <meta name="description" content="Anas Ali Khan — Creative Visual Designer, Graphic Designer, Video Editor and AI Content Creator.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#171717;--panel:#202020;--panel2:#262626;--text:#f5f3ef;--muted:#a7a39e;--orange:#d6b15f;--line:#343434;--radius:18px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.55}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1180px,calc(100% - 44px));margin:auto}
-    .topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
-    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.04em}.brand-mark{width:30px;height:30px;border-radius:50%;background:var(--orange);display:grid;place-items:center;color:#171717;font-weight:800}
-    nav{display:flex;gap:30px;color:#c7c3bd;font-size:13px}nav a:hover{color:var(--orange)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--orange);color:#171717;padding:12px 18px;border-radius:999px;font-size:12px;font-weight:700;transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
-    .hero{padding:72px 0 48px;display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center;min-height:590px}
-    .eyebrow{display:inline-flex;gap:8px;align-items:center;color:#d5d0c8;background:#ffffff0c;border:1px solid #ffffff12;border-radius:99px;padding:7px 12px;font-size:11px;letter-spacing:.04em}.dot{width:7px;height:7px;background:var(--orange);border-radius:50%}
-    h1,h2,h3,p{margin-top:0}h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(62px,9vw,124px);line-height:.86;letter-spacing:-.09em;margin:28px 0 24px;font-weight:600}h1 span{color:var(--orange)}.hero-copy{max-width:500px;color:var(--muted);font-size:15px}.hero-actions{display:flex;gap:12px;align-items:center;margin-top:28px}.btn-outline{border:1px solid #555;color:#eee;padding:11px 17px;border-radius:99px;font-size:12px}.hero-art{position:relative;min-height:430px;background:linear-gradient(145deg,#2c2927,#171717 65%);border:1px solid #ffffff14;border-radius:24px;overflow:hidden;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
-    .hero-art:before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,#d6b15f55,transparent 68%);right:-80px;top:-70px}.hero-art:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #ffffff24;border-radius:50%;right:30px;bottom:28px;box-shadow:0 0 0 30px #ffffff06,0 0 0 60px #ffffff04}
-    .art-top,.art-bottom{position:relative;z-index:1;display:flex;justify-content:space-between;color:#c9c3bc;font-size:11px}.art-word{position:relative;z-index:1;font-family:"Space Grotesk";font-size:clamp(44px,6vw,76px);letter-spacing:-.08em;line-height:.9}.art-word span{color:var(--orange)}.art-caption{position:relative;z-index:1;max-width:210px;color:#aaa;font-size:12px}
-    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:4px 0 82px}.stat{background:var(--panel);padding:23px;border-radius:14px;border:1px solid #ffffff08}.stat strong{display:block;color:var(--orange);font:600 34px "Space Grotesk";letter-spacing:-.06em}.stat span{color:var(--muted);font-size:11px}
-    section{padding:66px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:28px}.kicker{color:var(--orange);font-size:11px;text-transform:uppercase;letter-spacing:.16em;font-weight:700}.section-head h2,.about h2{font:600 clamp(34px,5vw,58px)/.98 "Space Grotesk";letter-spacing:-.07em;margin:10px 0 0}.section-head p{max-width:360px;color:var(--muted);font-size:13px;margin:0}
-    .about{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}.about-card{background:var(--panel);border-radius:var(--radius);padding:32px;border:1px solid #ffffff0d}.about-card p{color:var(--muted);font-size:14px}.about h2{margin-bottom:22px}.about-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tag{font-size:11px;color:#ddd;border:1px solid #ffffff20;border-radius:99px;padding:8px 11px}
-    .work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.work-card{background:var(--panel);border:1px solid #ffffff10;border-radius:16px;overflow:hidden}.video-frame{background:#101010;aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden}.video-frame video{width:100%;height:100%;object-fit:cover;display:block}.work-info{padding:17px 18px;display:flex;justify-content:space-between;gap:16px;align-items:center}.work-info h3{font:600 17px "Space Grotesk";margin:0}.work-info span{font-size:10px;color:var(--orange);white-space:nowrap}
-    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.service{background:var(--panel);border:1px solid #ffffff0b;border-radius:15px;padding:24px;min-height:190px}.service b{font:600 30px "Space Grotesk";color:var(--orange)}.service h3{font:600 18px "Space Grotesk";margin:18px 0 8px}.service p{font-size:12px;color:var(--muted);margin:0}
-    .process{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{background:var(--panel2);border-radius:14px;padding:22px;min-height:155px}.step strong{font:600 32px "Space Grotesk";color:var(--orange)}.step h3{font-size:14px;margin:14px 0 6px}.step p{font-size:11px;color:var(--muted);margin:0}
-    .cta{margin:60px 0 40px;background:linear-gradient(110deg,#292421,#1c1c1c);border:1px solid #ffffff12;border-radius:22px;padding:52px 28px;text-align:center;position:relative;overflow:hidden}.cta:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:#d6b15f22;filter:blur(20px);left:calc(50% - 130px);top:-190px}.cta h2{position:relative;font:600 clamp(32px,5vw,55px)/1 "Space Grotesk";letter-spacing:-.06em;margin:0 0 14px}.cta p{position:relative;color:var(--muted);font-size:13px;margin-bottom:24px}
-    footer{border-top:1px solid #ffffff14;padding:25px 0 35px;display:flex;justify-content:space-between;gap:18px;color:#8e8983;font-size:11px}.socials{display:flex;gap:18px}.socials a:hover{color:var(--orange)}
-    @media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:48px;gap:28px}.hero-art{min-height:330px}.stats{margin-bottom:40px}.about{grid-template-columns:1fr;gap:22px}.services,.process{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head p{margin-top:14px}}
-    @media(max-width:540px){.wrap{width:min(100% - 30px,1180px)}.topbar{height:66px}.nav-cta{padding:10px 13px}.hero{min-height:auto;padding:48px 0 30px}h1{font-size:67px}.hero-art{min-height:280px;padding:20px}.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:span 2}.work-grid{grid-template-columns:1fr}.services,.process{grid-template-columns:1fr}section{padding:48px 0}.work-info h3{font-size:15px}.cta{padding:40px 20px}footer{flex-direction:column}}
-  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
-    .hero-art{box-shadow:0 24px 80px #0005}.work-card,.service,.step,.stat,.about-card{transition:transform .25s ease,border-color .25s ease}.work-card:hover,.service:hover,.step:hover{transform:translateY(-5px);border-color:#d6b15f66}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
-  </style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f6f2">
+<title>Anas Ali Khan — Creative Visual Designer</title>
+<meta name="description" content="Anas Ali Khan — Graphic Designer, Video Editor and AI Content Creator.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f6f2;--paper:#fff;--ink:#20211f;--muted:#777873;--line:#e7e5de;--accent:#6e65d9;--soft:#eeecff;--green:#b6d7bd;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',sans-serif;--display:'Manrope',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#f7f6f2ed;backdrop-filter:blur(14px);z-index:20}.brand{font:800 15px var(--display);letter-spacing:-.06em}.brand span{color:var(--accent)}nav{display:flex;gap:30px;font-size:12px;color:#66675f}nav a:hover,.social a:hover{color:var(--accent)}.header-cta{border:1px solid var(--ink);padding:9px 16px;border-radius:99px;font-size:12px;font-weight:600;transition:.2s}.header-cta:hover{background:var(--ink);color:white}
+.hero{padding:88px 0 55px;display:grid;grid-template-columns:1.12fr .88fr;gap:70px;align-items:center}.availability{display:inline-flex;align-items:center;gap:9px;color:#66675f;font-size:11px;border:1px solid var(--line);border-radius:99px;padding:7px 12px}.availability i{width:7px;height:7px;background:#5baf75;border-radius:50%;display:inline-block}.hello{font:500 17px var(--serif);margin:30px 0 5px;color:#65665f}.hello span{color:var(--accent)}h1{font:700 clamp(54px,7vw,88px)/1.03 var(--display);letter-spacing:-.085em;margin:0 0 22px;max-width:680px}h1 em{font:500 1em var(--serif);letter-spacing:-.07em;color:var(--accent)}.intro{font-size:15px;line-height:1.8;color:#6f706a;max-width:520px}.actions{display:flex;gap:12px;align-items:center;margin-top:27px;flex-wrap:wrap}.primary{background:var(--ink);color:white;padding:13px 19px;border-radius:99px;font-size:12px;font-weight:600;transition:.2s}.primary:hover{background:var(--accent);transform:translateY(-2px)}.secondary{padding:12px 18px;border:1px solid var(--line);border-radius:99px;font-size:12px}.secondary:hover{border-color:var(--accent);color:var(--accent)}
+.portrait{min-height:430px;border-radius:8px 8px 110px 8px;background:#e9e6df;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}.portrait:before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:#d9d4fa;right:-60px;top:-70px}.portrait:after{content:"";position:absolute;width:250px;height:250px;border:1px solid #ffffffb0;border-radius:50%;left:-90px;bottom:-80px;box-shadow:0 0 0 35px #ffffff40,0 0 0 70px #ffffff25}.portrait-inner{position:relative;z-index:1;text-align:center}.monogram{width:190px;height:190px;border-radius:50%;background:var(--accent);color:white;display:grid;place-items:center;font:600 74px var(--serif);letter-spacing:-.08em;margin:0 auto 18px;box-shadow:0 20px 60px #6e65d933}.portrait-inner small{font-size:10px;letter-spacing:.18em;color:#66675f}.portrait-note{position:absolute;z-index:2;bottom:22px;right:24px;font-size:10px;color:#686960;letter-spacing:.08em}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:25px 0;margin:0 auto 40px}.metric{padding:0 25px;border-right:1px solid var(--line)}.metric:first-child{padding-left:0}.metric:last-child{border:0}.metric strong{font:700 30px var(--display);letter-spacing:-.07em;display:block}.metric span{font-size:11px;color:var(--muted)}
+section{padding:75px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px}.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:.19em;color:var(--accent);font-weight:700}.section-top h2,.about-title{font:700 clamp(34px,4.6vw,54px)/1.08 var(--display);letter-spacing:-.075em;margin:9px 0 0}.section-top p{max-width:350px;color:var(--muted);font-size:13px;margin:0}.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px}.about-title em{font:500 1em var(--serif);color:var(--accent)}.about-copy{color:#6f706a;font-size:14px;line-height:1.9}.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid var(--line);border-radius:99px;padding:7px 11px;font-size:10px;color:#5e5f59;background:#fff}
+.experience{background:#eeede7;border-radius:8px;padding:28px 30px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}.experience h3{font:700 19px var(--display);letter-spacing:-.04em;margin:5px 0}.experience p{font-size:12px;color:var(--muted);margin:0}.exp-date{font-size:11px;color:var(--accent);font-weight:700}
+.work-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.work-tabs a{font-size:11px;padding:8px 14px;border:1px solid var(--line);border-radius:99px}.work-tabs a:first-child,.work-tabs a:hover{background:var(--ink);color:white;border-color:var(--ink)}.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.work-card{background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:transform .25s,box-shadow .25s}.work-card:hover{transform:translateY(-4px);box-shadow:0 16px 35px #29282012}.media{aspect-ratio:16/10;background:#e9e7e1;overflow:hidden}.media video{width:100%;height:100%;object-fit:cover;display:block}.work-meta{padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}.work-meta h3{font:700 15px var(--display);margin:0;letter-spacing:-.03em}.work-meta span{font-size:9px;letter-spacing:.12em;color:var(--accent);white-space:nowrap}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.service{background:var(--paper);border:1px solid var(--line);padding:23px;border-radius:8px;min-height:175px}.service .num{font:500 20px var(--serif);color:var(--accent)}.service h3{font:700 15px var(--display);margin:18px 0 6px}.service p{font-size:11px;color:var(--muted);margin:0}
+.contact{background:#22231f;color:white;border-radius:10px;padding:55px 55px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}.contact h2{font:700 clamp(36px,5vw,60px)/1.05 var(--display);letter-spacing:-.08em;margin:12px 0}.contact h2 em{font:500 1em var(--serif);color:#b8b1ff}.contact p{color:#b9bab3;font-size:13px;margin:0}.contact .primary{background:#c7c2ff;color:#24232f}.contact .primary:hover{background:white}
+footer{padding:25px 0 35px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:#777870;font-size:10px}.social{display:flex;gap:20px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:760px){nav{display:none}.hero{grid-template-columns:1fr;gap:35px;padding:60px 0 38px}.portrait{min-height:330px}.metrics{grid-template-columns:1fr 1fr;row-gap:20px}.metric:nth-child(2){border:0}.metric:nth-child(3){padding-left:0}.about-grid{grid-template-columns:1fr;gap:20px}.section-top{display:block}.section-top p{margin-top:12px}.service-grid{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr;padding:38px 28px}}
+@media(max-width:520px){.wrap{width:calc(100% - 32px)}header{height:68px}.hero{padding-top:48px}h1{font-size:57px}.portrait{min-height:290px}.monogram{width:150px;height:150px;font-size:58px}.metrics{padding:20px 0}.metric{padding:0 12px}.metric strong{font-size:25px}section{padding:54px 0}.work-grid,.service-grid{grid-template-columns:1fr}.experience{grid-template-columns:1fr}.contact{padding:34px 22px}footer{flex-direction:column}.work-meta h3{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+</style>
 </head>
 <body>
-  <header class="wrap topbar">
-    <a class="brand" href="#home"><span class="brand-mark">A</span><span>ANAS ALI KHAN</span></a>
-    <nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Selected Work</a><a href="#services">Services</a><a href="#process">Process</a></nav>
-    <a class="nav-cta" href="#contact">Let's Talk ↗</a>
-  </header>
-
-  <main>
-    <div class="wrap hero" id="home">
-      <div>
-        <div class="eyebrow"><span class="dot"></span> CREATIVE VISUAL DESIGNER · PAKISTAN</div>
-        <h1>Ideas<br>into <span>Impact.</span></h1>
-        <p class="hero-copy">I’m Anas Ali Khan — a Creative Visual Designer, Video Editor and AI Content Creator. I build bold visuals, engaging videos and digital experiences that help brands stand out.</p>
-        <div class="hero-actions"><a class="btn" href="#work">Explore My Work ↗</a><a class="btn-outline" href="https://www.behance.net/khananasal44de" target="_blank" rel="noopener">Behance Portfolio</a></div>
-      </div>
-      <div class="hero-art">
-        <div class="art-top"><span>INDEPENDENT CREATIVE</span><span>AVAILABLE FOR PROJECTS ●</span></div>
-        <div class="art-word">Visual<br><span>Stories.</span></div>
-        <div class="art-bottom"><span>DESIGN · VIDEO · AI</span><span>01 / 03</span></div>
-        <p class="art-caption">Creative thinking meets purposeful design. Making every frame and every detail count.</p>
-      </div>
-    </div>
-
-    <div class="wrap stats">
-      <div class="stat"><strong>5+</strong><span>Years of creative experience</span></div>
-      <div class="stat"><strong>3</strong><span>Core creative disciplines</span></div>
-      <div class="stat"><strong>∞</strong><span>Ideas ready to be created</span></div>
-    </div>
-
-    <section class="wrap about" id="about">
-      <div><div class="kicker">A LITTLE ABOUT ME</div><h2>Crafting visuals that make brands stand out.</h2></div>
-      <div class="about-card"><p>I’m a visual creative focused on graphic design, video editing and AI-powered content creation. From brand identities and social media creatives to promotional videos and T-shirt artwork, I turn ideas into clear, memorable visuals.</p><p>My approach combines strong design fundamentals, attention to detail and modern creative tools to deliver work with purpose.</p><div class="about-tags"><span class="tag">Photoshop</span><span class="tag">Illustrator</span><span class="tag">Premiere Pro</span><span class="tag">After Effects</span><span class="tag">CapCut Pro</span><span class="tag">Google Flow</span><span class="tag">AI Tools</span></div></div>
-    </section>
-
-    <section class="wrap" id="experience">
-      <div class="section-head"><div><div class="kicker">EXPERIENCE</div><h2>Creative work. Real-world impact.</h2></div><p>Bringing design, video and modern AI tools together to create engaging brand communication.</p></div>
-      <div class="about-card">
-        <div class="kicker">CREATIVE DESIGNER & VIDEO EDITOR</div>
-        <h3 style="font:600 25px 'Space Grotesk';margin:12px 0 8px">King’s Group – Builders & Developers</h3>
-        <p>Creating visual content and video assets for brand communication, marketing campaigns and property promotions.</p>
-        <div class="about-tags"><span class="tag">Graphic Design</span><span class="tag">Video Editing</span><span class="tag">Promotional Content</span><span class="tag">AI-assisted Creation</span></div>
-      </div>
-    </section>
-
-    <section class="wrap" id="work">
-      <div class="section-head"><div><div class="kicker">SELECTED WORK</div><h2>Some things I’ve created.</h2></div><p>A selection of graphic design, promotional video and AI-powered creative work.</p></div>
-      <div class="work-grid">
-        <article class="work-card"><div class="video-frame"><video controls preload="metadata" playsinline><source src="Creating_promotional_video_for_logo_33094188_1080p.mp4" type="video/mp4">Your browser does not support video.</video></div><div class="work-info"><h3>Logo Promotional Video</h3><span>VIDEO EDITING</span></div></article>
-        <article class="work-card"><div class="video-frame"><video controls preload="metadata" playsinline><source src="Create_AI_promotional_video_64a01cbe.mp4" type="video/mp4">Your browser does not support video.</video></div><div class="work-info"><h3>AI Promotional Video</h3><span>AI VIDEO</span></div></article>
-        <article class="work-card"><div class="video-frame"><video controls preload="metadata" playsinline><source src="Creating_social_media_design_video_6025a04b.mp4" type="video/mp4">Your browser does not support video.</video></div><div class="work-info"><h3>Social Media Design</h3><span>GRAPHIC DESIGN</span></div></article>
-        <article class="work-card"><div class="video-frame"><video controls preload="metadata" playsinline><source src="Creating_custom_T-shirt_design_v%E2%80%A6_964d0b88_1080p.mp4" type="video/mp4">Your browser does not support video.</video></div><div class="work-info"><h3>T-Shirt & Vector Design</h3><span>APPAREL DESIGN</span></div></article>
-      </div>
-    </section>
-
-    <section class="wrap" id="services">
-      <div class="section-head"><div><div class="kicker">WHAT I DO</div><h2>Design solutions for every idea.</h2></div><p>From the first concept to the final export, I create visuals tailored to your brand and audience.</p></div>
-      <div class="services">
-        <div class="service"><b>01</b><h3>Graphic & Brand Design</h3><p>Logos, brand visuals, social media posts, ads and marketing creatives.</p></div>
-        <div class="service"><b>02</b><h3>Video Editing</h3><p>Promotional videos, reels, short-form content and engaging edits.</p></div>
-        <div class="service"><b>03</b><h3>AI Video Creation</h3><p>AI-powered visuals, creative concepts and cinematic brand content.</p></div>
-        <div class="service"><b>04</b><h3>T-Shirt & Vector Design</h3><p>Print-ready vector artwork, typography and custom apparel graphics.</p></div>
-        <div class="service"><b>05</b><h3>Social Media Creatives</h3><p>Scroll-stopping posts, campaigns, carousels and ad creatives.</p></div>
-        <div class="service"><b>06</b><h3>Motion Graphics</h3><p>Animated elements and motion-led visuals for digital content.</p></div>
-      </div>
-    </section>
-
-    <section class="wrap" id="process">
-      <div class="section-head"><div><div class="kicker">HOW I WORK</div><h2>From idea to final delivery.</h2></div><p>A simple, collaborative process keeps every project clear and focused.</p></div>
-      <div class="process">
-        <div class="step"><strong>01</strong><h3>Understand</h3><p>We discuss your goals, audience, references and creative direction.</p></div>
-        <div class="step"><strong>02</strong><h3>Create</h3><p>I develop the concept and refine the visuals around your requirements.</p></div>
-        <div class="step"><strong>03</strong><h3>Deliver</h3><p>You receive polished final files, ready for your platform or project.</p></div>
-      </div>
-    </section>
-
-    <section class="wrap" id="contact"><div class="cta"><div class="kicker">HAVE A PROJECT IN MIND?</div><h2>Let’s create something<br>exceptional.</h2><p>Have an idea, a brand or a video project? Let’s make it happen.</p><a class="btn" href="https://www.linkedin.com/in/anas-ali-khan-a13216126/" target="_blank" rel="noopener">Start a Conversation ↗</a></div></section>
-  </main>
-
-  <footer class="wrap"><span>© 2026 Anas Ali Khan. All rights reserved.</span><div class="socials"><a href="https://www.behance.net/khananasal44de" target="_blank" rel="noopener">Behance</a><a href="https://www.linkedin.com/in/anas-ali-khan-a13216126/" target="_blank" rel="noopener">LinkedIn</a><a href="https://drive.google.com/drive/folders/1xIzFfPRcvgRybJlCA57psTWQg8ndRmaO" target="_blank" rel="noopener">Video Portfolio</a></div></footer>
-<script>
-    const revealItems=document.querySelectorAll('section,.stat,.hero-art');
-    revealItems.forEach(el=>el.classList.add('reveal'));
-    if('IntersectionObserver' in window){
-      const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
-      revealItems.forEach(el=>observer.observe(el));
-    }else{revealItems.forEach(el=>el.classList.add('visible'))}
-  </script>
-</body>
-</html>
+<header class="wrap"><a class="brand" href="#home">ANAS ALI <span>KHAN.</span></a><nav><a href="#about">About</a><a href="#work">Graphics</a><a href="#services">Services</a><a href="#videos">Videos</a></nav><a class="header-cta" href="#contact">Let’s talk ↗</a></header>
+<main>
+<div class="wrap hero" id="home"><div><div class="availability"><i></i> Available for freelance & remote opportunities · Pakistan</div><p class="hello">Hello <span>✳</span> I’m Anas</p><h1>I design visuals<br>that make brands<br><em>stand out.</em></h1><p class="intro">Creative Visual Designer with 5+ years of experience in graphic design, video editing and AI-powered content. I turn ideas into engaging visuals, brand stories and digital content.</p><div class="actions"><a class="primary" href="#work">See my creative work ↘</a><a class="secondary" href="https://www.linkedin.com/in/anas-ali-khan-a13216126/" target="_blank" rel="noopener">Let’s connect ↗</a></div></div><div class="portrait"><div class="portrait-inner"><div class="monogram">AA</div><small>CREATIVE VISUAL DESIGNER</small></div><span class="portrait-note">DESIGN · VIDEO · AI</span></div></div>
+<div class="wrap metrics"><div class="metric"><strong>5+</strong><span>Years of creative experience</span></div><div class="metric"><strong>06</strong><span>Creative services</span></div><div class="metric"><strong>03</strong><span>Core disciplines</span></div><div class="metric"><strong>∞</strong><span>Ideas to bring to life</span></div></div>
+<section class="wrap" id="about"><div class="about-grid"><div><div class="eyebrow">01 — Meet the designer</div><h2 class="about-title">Good design<br>should feel<br><em>effortless.</em></h2></div><div><p class="about-copy">I’m Anas Ali Khan, a Creative Visual Designer and Video Editor with 5+ years of experience creating visual content for brands and businesses. My work spans graphic design, branding, social media campaigns, promotional videos, T-shirt artwork and AI-generated video content.</p><p class="about-copy">I combine creative thinking with practical design skills and modern tools to make content that communicates clearly and leaves a strong impression.</p><div class="pills"><span class="pill">Photoshop</span><span class="pill">Illustrator</span><span class="pill">Premiere Pro</span><span class="pill">After Effects</span><span class="pill">CapCut Pro</span><span class="pill">Google Flow</span><span class="pill">AI Tools</span></div></div></div></section>
+<section class="wrap" id="experience"><div class="section-top"><div><div class="eyebrow">02 — Experience</div><h2>Where creativity meets purpose.</h2></div><p>Designing and editing visual content that supports brand communication and marketing.</p></div><div class="experience"><div><div class="eyebrow">Creative Designer & Video Editor</div><h3>King’s Group – Builders & Developers</h3><p>Visual design, promotional content and video assets for brand and property marketing.</p></div><span class="exp-date">Professional experience</span></div></section>
+<section class="wrap" id="work"><div class="section-top"><div><div class="eyebrow">03 — Selected work</div><h2>A few things I’ve created.</h2></div><p>A selection of design, promotional video and AI-powered creative projects.</p></div><div class="work-tabs"><a href="#work">All work</a><a href="#work">Graphic design</a><a href="#videos">Video & AI</a><a href="#work">T-shirt design</a></div><div class="work-grid">
+<article class="work-card"><div class="media"><video controls preload="metadata" playsinline><source src="Creating_promotional_video_for_logo_33094188_1080p.mp4" type="video/mp4"></video></div><div class="work-meta"><h3>Logo Promotional Video</h3><span>VIDEO EDITING</span></div></article>
+<article class="work-card"><div class="media"><video controls preload="metadata" playsinline><source src="Create_AI_promotional_video_64a01cbe.mp4" type="video/mp4"></video></div><div class="work-meta"><h3>AI Promotional Video</h3><span>AI VIDEO</span></div></article>
+<article class="work-card"><div class="media"><video controls preload="metadata" playsinline><source src="Creating_social_media_design_video_6025a04b.mp4" type="video/mp4"></video></div><div class="work-meta"><h3>Social Media Design</h3><span>GRAPHIC DESIGN</span></div></article>
+<article class="work-card" id="videos"><div class="media"><video controls preload="metadata" playsinline><source src="Creating_custom_T-shirt_design_v%E2%80%A6_964d0b88_1080p.mp4" type="video/mp4"></video></div><div class="work-meta"><h3>Custom T-Shirt Design</h3><span>APPAREL DESIGN</span></div></article>
+</div></section>
+<section class="wrap" id="services"><div class="section-top"><div><div class="eyebrow">04 — What I do</div><h2>Creative services, thoughtfully made.</h2></div><p>From a single creative to a complete visual campaign, I help ideas find their visual voice.</p></div><div class="service-grid">
+<div class="service"><span class="num">01</span><h3>Graphic & Brand Design</h3><p>Logos, brand identity, marketing materials and visual systems.</p></div><div class="service"><span class="num">02</span><h3>Social Media Design</h3><p>Posts, ads, carousels and campaign creatives for digital platforms.</p></div><div class="service"><span class="num">03</span><h3>Video Editing</h3><p>Promotional videos, reels, short-form edits and storytelling.</p></div><div class="service"><span class="num">04</span><h3>AI Video Creation</h3><p>AI-powered concepts, cinematic visuals and branded content.</p></div><div class="service"><span class="num">05</span><h3>T-Shirt & Vector Design</h3><p>Custom apparel graphics, typography and print-ready vector artwork.</p></div><div class="service"><span class="num">06</span><h3>Motion Graphics</h3><p>Motion-led visuals and animated elements for digital content.</p></div>
+</div></section>
+<section class="wrap" id="contact"><div class="contact"><div><div class="eyebrow" style="color:#b8b1ff">05 — Next project</div><h2>Let’s make it clear<br><em>& beautiful.</em></h2><p>Have a project, a brand or an idea? Let’s create something meaningful.</p></div><div><a class="primary" href="https://www.linkedin.com/in/anas-ali-khan-a13216126/" target="_blank" rel="noopener">Start a conversation ↗</a><div class="social" style="margin-top:18px"><a href="https://www.behance.net/khananasal44de" target="_blank" rel="noopener">Behance ↗</a><a href="https://www.linkedin.com/in/anas-ali-khan-a13216126/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div></div></section>
+</main>
+<footer class="wrap"><span>© 2026 Anas Ali Khan · Designed with care.</span><div class="social"><a href="https://www.behance.net/khananasal44de" target="_blank" rel="noopener">Behance</a><a href="https://www.linkedin.com/in/anas-ali-khan-a13216126/" target="_blank" rel="noopener">LinkedIn</a><a href="https://drive.google.com/drive/folders/1xIzFfPRcvgRybJlCA57psTWQg8ndRmaO" target="_blank" rel="noopener">Portfolio</a></div></footer>
+<script>const items=document.querySelectorAll('section,.metric,.portrait');if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});items.forEach(x=>{x.classList.add('reveal');io.observe(x)})}else items.forEach(x=>x.classList.add('show'));</script>
+</body></html>
